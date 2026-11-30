@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//COMA HB//Robot FFHandball//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COMA HB · U11 M
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ffhb-2767878@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261108T120000
+DTEND;TZID=Europe/Paris:20261108T133000
+SUMMARY:U11 M · COMA HB – Elite Val-D'Oise 3 20-15
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U11M · 1e journé
+ e · U11M poule centre 2\nFiche du match : https://www.ffhandball.fr/compe
+ titions/saison-2026-2027-22/departemental/championnat-u11m-33630/poule-199
+ 538/rencontre-2767878/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767878/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767881@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261114T140000
+DTEND;TZID=Europe/Paris:20261114T153000
+SUMMARY:U11 M · Eaubonne HB 1 – COMA HB 24-14
+LOCATION:Gymnase Georges-Hebert Eaubonne\, Eaubonne
+DESCRIPTION:Extérieur · Gymnase Georges-Hebert Eaubonne\, Eaubonne\nChamp
+ ionnat U11M · 2e journée · U11M poule centre 2\nFiche du match : https:
+ //www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/champio
+ nnat-u11m-33630/poule-199538/rencontre-2767881/\nAgenda tenu à jour par l
+ e COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767881/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767886@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261122T100000
+DTEND;TZID=Europe/Paris:20261122T113000
+SUMMARY:U11 M · Elite Val-D'Oise 4 – COMA HB 24-8
+LOCATION:Gymnase Jean Jacques Mathieu Franconville\, Franconville
+DESCRIPTION:Extérieur · Gymnase Jean Jacques Mathieu Franconville\, Franc
+ onville\nChampionnat U11M · 3e journée · U11M poule centre 2\nFiche du 
+ match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/departe
+ mental/championnat-u11m-33630/poule-199538/rencontre-2767886/\nAgenda tenu
+  à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767886/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767891@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261129T130000
+DTEND;TZID=Europe/Paris:20261129T143000
+SUMMARY:U11 M · COMA HB – HBC du Parisis 2 23-6
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U11M · 4e journé
+ e · U11M poule centre 2\nFiche du match : https://www.ffhandball.fr/compe
+ titions/saison-2026-2027-22/departemental/championnat-u11m-33630/poule-199
+ 538/rencontre-2767891/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767891/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767896@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261205T150000
+DTEND;TZID=Europe/Paris:20261205T163000
+SUMMARY:U11 M · HBC St-Leu / Taverny 2 – COMA HB
+LOCATION:Gymnase Andre Messager Taverny\, Taverny
+DESCRIPTION:Extérieur · Gymnase Andre Messager Taverny\, Taverny\nChampio
+ nnat U11M · 5e journée · U11M poule centre 2\nFiche du match : https://
+ www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/championn
+ at-u11m-33630/poule-199538/rencontre-2767896/\nAgenda tenu à jour par le 
+ COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767896/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U11 M · HBC St-Leu / Taverny 2 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767900@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20261213T140000
+DTEND;TZID=Europe/Paris:20261213T153000
+SUMMARY:U11 M · COMA HB – HBC Sam (1)
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U11M · 6e journé
+ e · U11M poule centre 2\nFiche du match : https://www.ffhandball.fr/compe
+ titions/saison-2026-2027-22/departemental/championnat-u11m-33630/poule-199
+ 538/rencontre-2767900/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767900/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U11 M · COMA HB – HBC Sam (1)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2767903@comahb95
+DTSTAMP:20261130T212042Z
+DTSTART;TZID=Europe/Paris:20270117T160000
+DTEND;TZID=Europe/Paris:20270117T173000
+SUMMARY:U11 M · USDEM 1 – COMA HB
+LOCATION:Extérieur\, salle à confirmer
+DESCRIPTION:Extérieur\nChampionnat U11M · 7e journée · U11M poule centr
+ e 2\nFiche du match : https://www.ffhandball.fr/competitions/saison-2026-2
+ 027-22/departemental/championnat-u11m-33630/poule-199538/rencontre-2767903
+ /\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/championnat-u11m-33630/poule-199538/rencontre-2767903/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U11 M · USDEM 1 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
