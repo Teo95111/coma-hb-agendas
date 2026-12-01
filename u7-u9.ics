@@ -1,0 +1,541 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//COMA HB//Robot FFHandball//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COMA HB · U7 U9
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ffhb-2782431@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · FB2M HB 2 – COMA HB (horaire à confirmer)
+LOCATION:Extérieur\, salle à confirmer
+DESCRIPTION:Extérieur\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nF
+ iche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22
+ /departemental/plateaux-u9-mixte-33730/poule-200613/rencontre-2782431/\nAg
+ enda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200613/rencontre-2782431/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782434@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – Roissy-En-France HB 1 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200613/rencontre-2782434/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200613/rencontre-2782434/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782435@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – HB Goussainville 1 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200613/rencontre-2782435/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200613/rencontre-2782435/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782443@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261115T103000
+DTEND;TZID=Europe/Paris:20261115T120000
+SUMMARY:U7 U9 · HB St-Brice 95 1 – COMA HB 4-8
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Extérieur · Halle Roger-Ouvrard\nPlateaux U9 mixte · 1e jour
+ née · U9 plateau 5\nFiche du match : https://www.ffhandball.fr/competiti
+ ons/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poule-200615
+ /rencontre-2782443/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200615/rencontre-2782443/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782446@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261115T103000
+DTEND;TZID=Europe/Paris:20261115T120000
+SUMMARY:U7 U9 · COMA HB – HBC St-Leu / Taverny 1 4-8
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nPlateaux U9 mixte · 1e journ
+ ée · U9 plateau 5\nFiche du match : https://www.ffhandball.fr/competitio
+ ns/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poule-200615/
+ rencontre-2782446/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200615/rencontre-2782446/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782447@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261115T103000
+DTEND;TZID=Europe/Paris:20261115T120000
+SUMMARY:U7 U9 · COMA HB – Cergy HB (1) 3-16
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nPlateaux U9 mixte · 1e journ
+ ée · U9 plateau 5\nFiche du match : https://www.ffhandball.fr/competitio
+ ns/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poule-200615/
+ rencontre-2782447/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200615/rencontre-2782447/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782474@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261128T133000
+DTEND;TZID=Europe/Paris:20261128T150000
+SUMMARY:U7 U9 · ASFM HB 2 – COMA HB
+LOCATION:Gymnase Municipal\, Survilliers
+DESCRIPTION:Extérieur · Gymnase Municipal\, Survilliers\nPlateaux U9 mixt
+ e · 1e journée · U9 plateau 3\nFiche du match : https://www.ffhandball.
+ fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/
+ poule-200621/rencontre-2782474/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200621/rencontre-2782474/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · ASFM HB 2 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782477@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261128T133000
+DTEND;TZID=Europe/Paris:20261128T150000
+SUMMARY:U7 U9 · COMA HB – Cergy HB (2)
+LOCATION:Gymnase Municipal\, Survilliers
+DESCRIPTION:Domicile · Gymnase Municipal\, Survilliers\nPlateaux U9 mixte 
+ · 1e journée · U9 plateau 3\nFiche du match : https://www.ffhandball.fr
+ /competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/po
+ ule-200621/rencontre-2782477/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200621/rencontre-2782477/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – Cergy HB (2)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782478@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261128T133000
+DTEND;TZID=Europe/Paris:20261128T150000
+SUMMARY:U7 U9 · COMA HB – USDEM 1
+LOCATION:Gymnase Municipal\, Survilliers
+DESCRIPTION:Domicile · Gymnase Municipal\, Survilliers\nPlateaux U9 mixte 
+ · 1e journée · U9 plateau 3\nFiche du match : https://www.ffhandball.fr
+ /competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/po
+ ule-200621/rencontre-2782478/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200621/rencontre-2782478/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – USDEM 1
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782480@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261129T100000
+DTEND;TZID=Europe/Paris:20261129T113000
+SUMMARY:U7 U9 · HBC St-Leu / Taverny 1 – COMA HB 5-2
+LOCATION:Gymnase Andre Messager Taverny\, Taverny
+DESCRIPTION:Extérieur · Gymnase Andre Messager Taverny\, Taverny\nPlateau
+ x U9 mixte · 1e journée · U9 plateau 4\nFiche du match : https://www.ff
+ handball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mix
+ te-33730/poule-200623/rencontre-2782480/\nAgenda tenu à jour par le COMA 
+ HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200623/rencontre-2782480/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782483@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261129T100000
+DTEND;TZID=Europe/Paris:20261129T113000
+SUMMARY:U7 U9 · COMA HB – US Ezanville / Ecouen HB 1 4-9
+LOCATION:Gymnase Andre Messager Taverny\, Taverny
+DESCRIPTION:Domicile · Gymnase Andre Messager Taverny\, Taverny\nPlateaux 
+ U9 mixte · 1e journée · U9 plateau 4\nFiche du match : https://www.ffha
+ ndball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte
+ -33730/poule-200623/rencontre-2782483/\nAgenda tenu à jour par le COMA HB
+ .
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200623/rencontre-2782483/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782484@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261129T100000
+DTEND;TZID=Europe/Paris:20261129T113000
+SUMMARY:U7 U9 · COMA HB – HBC Soisy / Andilly / Margency 1 1-19
+LOCATION:Gymnase Andre Messager Taverny\, Taverny
+DESCRIPTION:Domicile · Gymnase Andre Messager Taverny\, Taverny\nPlateaux 
+ U9 mixte · 1e journée · U9 plateau 4\nFiche du match : https://www.ffha
+ ndball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte
+ -33730/poule-200623/rencontre-2782484/\nAgenda tenu à jour par le COMA HB
+ .
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200623/rencontre-2782484/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782548@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261212T160000
+DTEND;TZID=Europe/Paris:20261212T173000
+SUMMARY:U7 U9 · HBC Parisis (1) – COMA HB
+LOCATION:COSEC Montigny\, Montigny-les-Cormeilles
+DESCRIPTION:Extérieur · COSEC Montigny\, Montigny-les-Cormeilles\nPlateau
+ x U9 mixte · 1e journée · U9 plateau 6\nFiche du match : https://www.ff
+ handball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mix
+ te-33730/poule-200633/rencontre-2782548/\nAgenda tenu à jour par le COMA 
+ HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200633/rencontre-2782548/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · HBC Parisis (1) – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782551@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261212T160000
+DTEND;TZID=Europe/Paris:20261212T173000
+SUMMARY:U7 U9 · COMA HB – ASFM HB 1
+LOCATION:COSEC Montigny\, Montigny-les-Cormeilles
+DESCRIPTION:Domicile · COSEC Montigny\, Montigny-les-Cormeilles\nPlateaux 
+ U9 mixte · 1e journée · U9 plateau 6\nFiche du match : https://www.ffha
+ ndball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte
+ -33730/poule-200633/rencontre-2782551/\nAgenda tenu à jour par le COMA HB
+ .
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200633/rencontre-2782551/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – ASFM HB 1
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782552@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261212T160000
+DTEND;TZID=Europe/Paris:20261212T173000
+SUMMARY:U7 U9 · COMA HB – Elite Val-D'Oise 2
+LOCATION:COSEC Montigny\, Montigny-les-Cormeilles
+DESCRIPTION:Domicile · COSEC Montigny\, Montigny-les-Cormeilles\nPlateaux 
+ U9 mixte · 1e journée · U9 plateau 6\nFiche du match : https://www.ffha
+ ndball.fr/competitions/saison-2026-2027-22/departemental/plateaux-u9-mixte
+ -33730/poule-200633/rencontre-2782552/\nAgenda tenu à jour par le COMA HB
+ .
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200633/rencontre-2782552/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – Elite Val-D'Oise 2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782556@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261213T140000
+DTEND;TZID=Europe/Paris:20261213T153000
+SUMMARY:U7 U9 · Montmagny HB 1 – COMA HB
+LOCATION:Gymnase Utrillo\, Montmagny
+DESCRIPTION:Extérieur · Gymnase Utrillo\, Montmagny\nPlateaux U9 mixte ·
+  1e journée · U9 plateau 7\nFiche du match : https://www.ffhandball.fr/c
+ ompetitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poul
+ e-200634/rencontre-2782556/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200634/rencontre-2782556/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · Montmagny HB 1 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782558@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261213T140000
+DTEND;TZID=Europe/Paris:20261213T153000
+SUMMARY:U7 U9 · USDEM 1 – COMA HB
+LOCATION:Gymnase Utrillo\, Montmagny
+DESCRIPTION:Extérieur · Gymnase Utrillo\, Montmagny\nPlateaux U9 mixte ·
+  1e journée · U9 plateau 7\nFiche du match : https://www.ffhandball.fr/c
+ ompetitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poul
+ e-200634/rencontre-2782558/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200634/rencontre-2782558/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · USDEM 1 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2782559@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20261213T140000
+DTEND;TZID=Europe/Paris:20261213T153000
+SUMMARY:U7 U9 · HBC Parisis (2) – COMA HB
+LOCATION:Gymnase Utrillo\, Montmagny
+DESCRIPTION:Extérieur · Gymnase Utrillo\, Montmagny\nPlateaux U9 mixte ·
+  1e journée · U9 plateau 7\nFiche du match : https://www.ffhandball.fr/c
+ ompetitions/saison-2026-2027-22/departemental/plateaux-u9-mixte-33730/poul
+ e-200634/rencontre-2782559/\nAgenda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200634/rencontre-2782559/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · HBC Parisis (2) – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783125@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – Cergy HB 1 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 4\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200701/rencontre-2783125/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200701/rencontre-2783125/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783126@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – Elite Val-D'Oise 2 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 4\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200701/rencontre-2783126/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200701/rencontre-2783126/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783127@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – ASFM HB 2 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 4\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200701/rencontre-2783127/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200701/rencontre-2783127/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783144@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270116T154500
+DTEND;TZID=Europe/Paris:20270116T171500
+SUMMARY:U7 U9 · HB Goussainville 1 – COMA HB
+LOCATION:Extérieur\, salle à confirmer
+DESCRIPTION:Extérieur\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nF
+ iche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22
+ /departemental/plateaux-u9-mixte-33730/poule-200704/rencontre-2783144/\nAg
+ enda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200704/rencontre-2783144/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · HB Goussainville 1 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783146@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270116T154500
+DTEND;TZID=Europe/Paris:20270116T171500
+SUMMARY:U7 U9 · USDEM 2 – COMA HB
+LOCATION:Extérieur\, salle à confirmer
+DESCRIPTION:Extérieur\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nF
+ iche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22
+ /departemental/plateaux-u9-mixte-33730/poule-200704/rencontre-2783146/\nAg
+ enda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200704/rencontre-2783146/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · USDEM 2 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783148@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270116T154500
+DTEND;TZID=Europe/Paris:20270116T171500
+SUMMARY:U7 U9 · COMA HB – Montmagny HB 1
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200704/rencontre-2783148/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200704/rencontre-2783148/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – Montmagny HB 1
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783161@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270130T143000
+DTEND;TZID=Europe/Paris:20270130T160000
+SUMMARY:U7 U9 · Montmagny HB 2 – COMA HB
+LOCATION:Extérieur\, salle à confirmer
+DESCRIPTION:Extérieur\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nF
+ iche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22
+ /departemental/plateaux-u9-mixte-33730/poule-200707/rencontre-2783161/\nAg
+ enda tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200707/rencontre-2783161/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · Montmagny HB 2 – COMA HB
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783164@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270130T143000
+DTEND;TZID=Europe/Paris:20270130T160000
+SUMMARY:U7 U9 · COMA HB – HBC Parisis (1)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200707/rencontre-2783164/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200707/rencontre-2783164/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – HBC Parisis (1)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783165@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;TZID=Europe/Paris:20270130T143000
+DTEND;TZID=Europe/Paris:20270130T160000
+SUMMARY:U7 U9 · COMA HB – HVO (2)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 3\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200707/rencontre-2783165/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200707/rencontre-2783165/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U7 U9 · COMA HB – HVO (2)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783185@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – HVO HB L'Isle-Adam / Persan 1 (horaire à conf
+ irmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200711/rencontre-2783185/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200711/rencontre-2783185/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783186@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – FB2M HB 1 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200711/rencontre-2783186/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200711/rencontre-2783186/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffhb-2783187@comahb95
+DTSTAMP:20261201T211812Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:U7 U9 · COMA HB – Marines HB 1 (horaire à confirmer)
+LOCATION:Domicile\, salle à confirmer
+DESCRIPTION:Domicile\nPlateaux U9 mixte · 1e journée · U9 plateau 7\nFic
+ he du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/d
+ epartemental/plateaux-u9-mixte-33730/poule-200711/rencontre-2783187/\nAgen
+ da tenu à jour par le COMA HB.
+URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
+ l/plateaux-u9-mixte-33730/poule-200711/rencontre-2783187/
+END:VEVENT
+END:VCALENDAR
