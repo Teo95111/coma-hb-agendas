@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ffhb-2758322@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261128T133000
 DTEND;TZID=Europe/Paris:20261128T150000
 SUMMARY:U11 F2 · COMA HB – AAS Sarcelles / Villiers-Le-Bel HB 1
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758330@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261212T140000
 DTEND;TZID=Europe/Paris:20261212T153000
 SUMMARY:U11 F2 · COMA HB – Montmagny HB 1 9-6
@@ -61,7 +61,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758334@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -77,22 +77,27 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758338@comahb95
-DTSTAMP:20261222T073218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:U11 F2 · COMA HB – HB Goussainville 1 (horaire à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U11F · 7e journée · U11F poule B\nFich
- e du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/de
- partemental/championnat-u11f-33634/poule-199553/rencontre-2758338/\nAgenda
-  tenu à jour par le COMA HB.
+DTSTAMP:20261223T214049Z
+DTSTART;TZID=Europe/Paris:20270124T100000
+DTEND;TZID=Europe/Paris:20270124T113000
+SUMMARY:U11 F2 · COMA HB – HB Goussainville 1
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U11F · 7e journé
+ e · U11F poule B\nFiche du match : https://www.ffhandball.fr/competitions
+ /saison-2026-2027-22/departemental/championnat-u11f-33634/poule-199553/ren
+ contre-2758338/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u11f-33634/poule-199553/rencontre-2758338/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U11 F2 · COMA HB – HB Goussainville 1
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758326@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261205T153000
 DTEND;TZID=Europe/Paris:20261205T170000
 SUMMARY:U11 F2 · ASFM 1 – COMA HB 17-8
