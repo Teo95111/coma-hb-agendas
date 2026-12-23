@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ffhb-2632987@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261128T200000
 DTEND;TZID=Europe/Paris:20261128T213000
 SUMMARY:Seniors M · COMA HB – Elite Val-d'Oise 1D 37-20
@@ -41,7 +41,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2632993@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261205T203000
 DTEND;TZID=Europe/Paris:20261205T220000
 SUMMARY:Seniors M · HB St-Brice 95 1A – COMA HB 30-26
@@ -56,7 +56,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2632999@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261212T200000
 DTEND;TZID=Europe/Paris:20261212T213000
 SUMMARY:Seniors M · COMA HB – HBC du Parisis 1B 39-26
@@ -71,7 +71,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633005@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -86,7 +86,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633011@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -101,38 +101,48 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633017@comahb95
-DTSTAMP:20261222T073218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:Seniors M · COMA HB – USDEM 1B (horaire à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\n1re division +16M · 12e journée\nFiche du match : h
- ttps://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/1e
- re-division-16m-32468/poule-190731/rencontre-2633017/\nAgenda tenu à jour
-  par le COMA HB.
+DTSTAMP:20261223T214048Z
+DTSTART;TZID=Europe/Paris:20270123T200000
+DTEND;TZID=Europe/Paris:20270123T213000
+SUMMARY:Seniors M · COMA HB – USDEM 1B
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\n1re division +16M · 12e journ
+ ée\nFiche du match : https://www.ffhandball.fr/competitions/saison-2026-2
+ 027-22/departemental/1ere-division-16m-32468/poule-190731/rencontre-263301
+ 7/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/1ere-division-16m-32468/poule-190731/rencontre-2633017/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seniors M · COMA HB – USDEM 1B
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633023@comahb95
-DTSTAMP:20261222T073218Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
-SUMMARY:Seniors M · HBC Soisy / Andilly / Margency 1B – COMA HB (horaire
-  à confirmer)
-LOCATION:Extérieur\, salle à confirmer
-DESCRIPTION:Extérieur\n1re division +16M · 13e journée\nFiche du match :
-  https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/
- 1ere-division-16m-32468/poule-190731/rencontre-2633023/\nAgenda tenu à jo
- ur par le COMA HB.
+DTSTAMP:20261223T214048Z
+DTSTART;TZID=Europe/Paris:20270131T160000
+DTEND;TZID=Europe/Paris:20270131T173000
+SUMMARY:Seniors M · HBC Soisy / Andilly / Margency 1B – COMA HB
+LOCATION:Complexe Sportif Albert Schweitzer Soisy sous Montmorency\, Soisy-
+ sous-Montmorency
+DESCRIPTION:Extérieur · Complexe Sportif Albert Schweitzer Soisy sous Mon
+ tmorency\, Soisy-sous-Montmorency\n1re division +16M · 13e journée\nFich
+ e du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/de
+ partemental/1ere-division-16m-32468/poule-190731/rencontre-2633023/\nAgend
+ a tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/1ere-division-16m-32468/poule-190731/rencontre-2633023/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seniors M · HBC Soisy / Andilly / Margency 1B – COMA HB
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633029@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -147,7 +157,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633035@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -162,7 +172,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633041@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20270313T180000
 DTEND;TZID=Europe/Paris:20270313T193000
 SUMMARY:Seniors M · Montmagny HB – COMA HB
@@ -181,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633047@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -197,7 +207,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633053@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -212,7 +222,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633059@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -227,7 +237,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633065@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT
@@ -242,7 +252,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633071@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
@@ -257,7 +267,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2633077@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
@@ -272,9 +282,9 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2784091@comahb95
-DTSTAMP:20261222T073218Z
-DTSTART;TZID=Europe/Paris:20270109T203000
-DTEND;TZID=Europe/Paris:20270109T220000
+DTSTAMP:20261223T214048Z
+DTSTART;TZID=Europe/Paris:20270109T183000
+DTEND;TZID=Europe/Paris:20270109T200000
 SUMMARY:Seniors M · ES Colombienne – COMA HB
 LOCATION:Complexe Sportif Marie-Jose Perec\, Colombes
 DESCRIPTION:Extérieur · Complexe Sportif Marie-Jose Perec\, Colombes\nCou
@@ -292,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2797533@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261219T210000
 DTEND;TZID=Europe/Paris:20261219T223000
 SUMMARY:Seniors M · Athletic Club de Bobigny – COMA HB
@@ -313,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2797535@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261219T210000
 DTEND;TZID=Europe/Paris:20261219T223000
 SUMMARY:Seniors M · HBC la Therouanne – COMA HB
@@ -334,10 +344,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2797537@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214048Z
 DTSTART;TZID=Europe/Paris:20261219T193000
 DTEND;TZID=Europe/Paris:20261219T210000
-SUMMARY:Seniors M · COMA HB – Association Saint-Maurice-Du-Perreux
+SUMMARY:Seniors M · COMA HB – Association Saint-Maurice-Du-Perreux 19-21
 LOCATION:La Gaite\, Le-Perreux-sur-Marne
 DESCRIPTION:Domicile · La Gaite\, Le-Perreux-sur-Marne\nCoupe de France d
  épartementale masculine · 1e journée · Tournoi 35\nFiche du match : ht
@@ -347,10 +357,5 @@ DESCRIPTION:Domicile · La Gaite\, Le-Perreux-sur-Marne\nCoupe de France d
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-fra
  nce/coupe-de-france-caisse-d-epargne-departementale-masculine-2026-2027-33
  244/poule-202036/rencontre-2797537/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Seniors M · COMA HB – Association Saint-Maurice-Du-Perreux
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 END:VCALENDAR
