@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ffhb-2767708@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;TZID=Europe/Paris:20261219T190000
 DTEND;TZID=Europe/Paris:20261219T203000
-SUMMARY:U18 M · HBC St-Leu / Taverny 1 – COMA HB
+SUMMARY:U18 M · HBC St-Leu / Taverny 1 – COMA HB 33-30
 LOCATION:Gymnase Andre Messager Taverny\, Taverny
 DESCRIPTION:Extérieur · Gymnase Andre Messager Taverny\, Taverny\nChampio
  nnat U18M · 2e journée · U18M 2e division\nFiche du match : https://www
@@ -38,15 +38,10 @@ DESCRIPTION:Extérieur · Gymnase Andre Messager Taverny\, Taverny\nChampio
  A HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u18m-33055/poule-199673/rencontre-2767708/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:U18 M · HBC St-Leu / Taverny 1 – COMA HB
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767715@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;TZID=Europe/Paris:20261128T183000
 DTEND;TZID=Europe/Paris:20261128T200000
 SUMMARY:U18 M · US Ezanville / Ecouen HB 1 – COMA HB 38-40
@@ -61,7 +56,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767721@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;TZID=Europe/Paris:20261205T163000
 DTEND;TZID=Europe/Paris:20261205T180000
 SUMMARY:U18 M · COMA HB – Elite Val-d'Oise 3 43-25
@@ -76,7 +71,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767728@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;TZID=Europe/Paris:20261213T143000
 DTEND;TZID=Europe/Paris:20261213T160000
 SUMMARY:U18 M · Ent. St Brice / Montmagny 1 – COMA HB 25-32
@@ -91,38 +86,47 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767731@comahb95
-DTSTAMP:20261222T073220Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
-SUMMARY:U18 M · COMA HB – Aas Sarcelles / Villiers-le-Bel HB 1 (horaire 
- à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U18M · 7e journée · U18M 2e division\n
- Fiche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-2
- 2/departemental/championnat-u18m-33055/poule-199673/rencontre-2767731/\nAg
- enda tenu à jour par le COMA HB.
+DTSTAMP:20261223T214055Z
+DTSTART;TZID=Europe/Paris:20270116T180000
+DTEND;TZID=Europe/Paris:20270116T193000
+SUMMARY:U18 M · COMA HB – Aas Sarcelles / Villiers-le-Bel HB 1
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U18M · 7e journé
+ e · U18M 2e division\nFiche du match : https://www.ffhandball.fr/competit
+ ions/saison-2026-2027-22/departemental/championnat-u18m-33055/poule-199673
+ /rencontre-2767731/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u18m-33055/poule-199673/rencontre-2767731/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U18 M · COMA HB – Aas Sarcelles / Villiers-le-Bel HB 1
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767736@comahb95
-DTSTAMP:20261222T073220Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:U18 M · COMA HB – USDEM 2 (horaire à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U18M · 8e journée · U18M 2e division\n
- Fiche du match : https://www.ffhandball.fr/competitions/saison-2026-2027-2
- 2/departemental/championnat-u18m-33055/poule-199673/rencontre-2767736/\nAg
- enda tenu à jour par le COMA HB.
+DTSTAMP:20261223T214055Z
+DTSTART;TZID=Europe/Paris:20270123T180000
+DTEND;TZID=Europe/Paris:20270123T193000
+SUMMARY:U18 M · COMA HB – USDEM 2
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U18M · 8e journé
+ e · U18M 2e division\nFiche du match : https://www.ffhandball.fr/competit
+ ions/saison-2026-2027-22/departemental/championnat-u18m-33055/poule-199673
+ /rencontre-2767736/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u18m-33055/poule-199673/rencontre-2767736/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U18 M · COMA HB – USDEM 2
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767745@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -137,7 +141,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767753@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -152,7 +156,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767756@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -167,7 +171,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767760@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -183,7 +187,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767766@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -198,7 +202,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767773@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -214,7 +218,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767776@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -230,7 +234,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767781@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT
@@ -245,7 +249,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767744@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;TZID=Europe/Paris:20270131T101500
 DTEND;TZID=Europe/Paris:20270131T114500
 SUMMARY:U18 M · HBC Sannois 1 – COMA HB
@@ -264,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2767789@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
@@ -279,7 +283,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2801729@comahb95
-DTSTAMP:20261222T073220Z
+DTSTAMP:20261223T214055Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
