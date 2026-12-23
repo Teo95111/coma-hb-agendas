@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ffhb-2758551@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;TZID=Europe/Paris:20261129T110000
 DTEND;TZID=Europe/Paris:20261129T123000
 SUMMARY:U13 M · COMA HB – HB St-Brice 95 1 12-19
@@ -41,7 +41,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758556@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;TZID=Europe/Paris:20261205T133000
 DTEND;TZID=Europe/Paris:20261205T150000
 SUMMARY:U13 M · COMA HB – HBC St-Leu / Taverny 1 15-16
@@ -56,7 +56,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758561@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;TZID=Europe/Paris:20261213T120000
 DTEND;TZID=Europe/Paris:20261213T133000
 SUMMARY:U13 M · Aas Sarcelles / Villiers-le-Bel HB 1 – COMA HB 17-20
@@ -71,37 +71,47 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758565@comahb95
-DTSTAMP:20261223T073221Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
-SUMMARY:U13 M · COMA HB – ACSC Cormeilles HB 1 (horaire à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U13M · 7e journée · U13M 2e div\nFiche
-  du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/dep
- artemental/championnat-u13m-32915/poule-199571/rencontre-2758565/\nAgenda 
- tenu à jour par le COMA HB.
+DTSTAMP:20261223T214052Z
+DTSTART;TZID=Europe/Paris:20270116T140000
+DTEND;TZID=Europe/Paris:20270116T153000
+SUMMARY:U13 M · COMA HB – ACSC Cormeilles HB 1
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U13M · 7e journé
+ e · U13M 2e div\nFiche du match : https://www.ffhandball.fr/competitions/
+ saison-2026-2027-22/departemental/championnat-u13m-32915/poule-199571/renc
+ ontre-2758565/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u13m-32915/poule-199571/rencontre-2758565/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U13 M · COMA HB – ACSC Cormeilles HB 1
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758568@comahb95
-DTSTAMP:20261223T073221Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:U13 M · COMA HB – FB2M HB 1 (horaire à confirmer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U13M · 8e journée · U13M 2e div\nFiche
-  du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/dep
- artemental/championnat-u13m-32915/poule-199571/rencontre-2758568/\nAgenda 
- tenu à jour par le COMA HB.
+DTSTAMP:20261223T214052Z
+DTSTART;TZID=Europe/Paris:20270123T130000
+DTEND;TZID=Europe/Paris:20270123T143000
+SUMMARY:U13 M · COMA HB – FB2M HB 1
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U13M · 8e journé
+ e · U13M 2e div\nFiche du match : https://www.ffhandball.fr/competitions/
+ saison-2026-2027-22/departemental/championnat-u13m-32915/poule-199571/renc
+ ontre-2758568/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u13m-32915/poule-199571/rencontre-2758568/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U13 M · COMA HB – FB2M HB 1
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758571@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;TZID=Europe/Paris:20270228T143000
 DTEND;TZID=Europe/Paris:20270228T160000
 SUMMARY:U13 M · Montmagny HB 1 – COMA HB
@@ -120,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758574@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -135,7 +145,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758579@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;TZID=Europe/Paris:20270320T140000
 DTEND;TZID=Europe/Paris:20270320T153000
 SUMMARY:U13 M · HB St-Brice 95 1 – COMA HB
@@ -154,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758584@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -169,7 +179,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758589@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -185,7 +195,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758593@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT
@@ -200,7 +210,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2801916@comahb95
-DTSTAMP:20261223T073221Z
+DTSTAMP:20261223T214052Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
