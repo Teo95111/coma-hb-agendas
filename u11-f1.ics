@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ffhb-2758294@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261128T144500
 DTEND;TZID=Europe/Paris:20261128T161500
 SUMMARY:U11 F1 · COMA HB – Cergy HB 2 30-5
@@ -41,7 +41,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758298@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261205T113000
 DTEND;TZID=Europe/Paris:20261205T130000
 SUMMARY:U11 F1 · HBC Parisis 1 – COMA HB 23-13
@@ -56,7 +56,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758302@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20261212T153000
 DTEND;TZID=Europe/Paris:20261212T170000
 SUMMARY:U11 F1 · COMA HB – ASSOA HB 1 29-7
@@ -71,7 +71,7 @@ URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758306@comahb95
-DTSTAMP:20261222T073218Z
+DTSTAMP:20261223T214049Z
 DTSTART;TZID=Europe/Paris:20270116T150000
 DTEND;TZID=Europe/Paris:20270116T163000
 SUMMARY:U11 F1 · HBC St-Leu / Taverny 1 – COMA HB
@@ -91,18 +91,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffhb-2758310@comahb95
-DTSTAMP:20261222T073218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:U11 F1 · COMA HB – Ent. Eaubonne / USDEM U11f (horaire à confir
- mer)
-LOCATION:Domicile\, salle à confirmer
-DESCRIPTION:Domicile\nChampionnat U11F · 7e journée · U11F poule A\nFich
- e du match : https://www.ffhandball.fr/competitions/saison-2026-2027-22/de
- partemental/championnat-u11f-33634/poule-199550/rencontre-2758310/\nAgenda
-  tenu à jour par le COMA HB.
+DTSTAMP:20261223T214049Z
+DTSTART;TZID=Europe/Paris:20270123T143000
+DTEND;TZID=Europe/Paris:20270123T160000
+SUMMARY:U11 F1 · COMA HB – Ent. Eaubonne / USDEM U11f
+LOCATION:Halle des sports Roger-Ouvrard\, 6 allée Romain-Rolland\, 95100 A
+ rgenteuil
+DESCRIPTION:Domicile · Halle Roger-Ouvrard\nChampionnat U11F · 7e journé
+ e · U11F poule A\nFiche du match : https://www.ffhandball.fr/competitions
+ /saison-2026-2027-22/departemental/championnat-u11f-33634/poule-199550/ren
+ contre-2758310/\nAgenda tenu à jour par le COMA HB.
 URL:https://www.ffhandball.fr/competitions/saison-2026-2027-22/departementa
  l/championnat-u11f-33634/poule-199550/rencontre-2758310/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:U11 F1 · COMA HB – Ent. Eaubonne / USDEM U11f
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
